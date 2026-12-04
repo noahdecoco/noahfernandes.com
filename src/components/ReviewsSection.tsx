@@ -5,15 +5,18 @@ import SectionTitle from "./layout/SectionTitle";
 
 export type Review = { quote: string; name: string };
 
-// "Kind Words": short review quotes with a link to all reviews on Hipsy
+// "Kind Words": short review quotes with a link to all the reviews
 export default function ReviewsSection({
   kicker,
   reviews,
   className,
+  link = { label: "Read all reviews on Hipsy", href: HIPSY_URL },
 }: {
   kicker: string;
   reviews: Review[];
   className?: string;
+  // where "read all reviews" points
+  link?: { label: string; href: string };
 }) {
   return (
     <Section
@@ -40,12 +43,12 @@ export default function ReviewsSection({
       </div>
       <p className="text-center mt-16">
         <a
-          href={HIPSY_URL}
+          href={link.href}
           target="_blank"
           rel="noopener noreferrer"
           className={linkClass}
         >
-          Read all reviews on Hipsy
+          {link.label}
         </a>
       </p>
     </Section>

@@ -7,6 +7,9 @@ export const BTW_ID = "NL003447542B70";
 export const SPOTIFY_ARTIST_ID = "5p3IIXsYQPHxCrtggdRAJ6";
 export const YOUTUBE_URL = "https://www.youtube.com/@sounds-like-noah";
 export const HIPSY_URL = "https://hipsy.nl/safeandsoundjourneys";
+// the Safe and Sound Journeys listing on Google Maps, with its reviews
+export const GOOGLE_REVIEWS_URL =
+  "https://www.google.com/maps/place/?q=place_id:ChIJbczyFTOdVaYR11YfIeetH-M";
 export const JOURNEYS_PATH = "/journeys/";
 export const INSTAGRAM_URL = "https://www.instagram.com/sounds.like.noah/";
 export const INSIGHT_TIMER_URL = "https://insighttimer.com/noahfernandes";

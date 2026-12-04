@@ -67,25 +67,42 @@ export const OFFERINGS: Offering[] = [
   },
 ];
 
-// short quotes from Safe and Sound Journeys reviews on Hipsy
+// short quotes from Google reviews of private sessions
+// (the journeys page keeps its own quotes from the Hipsy group events)
 export const REVIEWS: Review[] = [
   {
-    quote: "The music Noah makes picks you up and takes you along.",
-    name: "Bas",
-  },
-  {
-    quote: "Noah's music and singing created a safe space for me.",
-    name: "Ine",
+    quote:
+      "Noah took me on a journey deep within myself. I met parts of me that were whispering and could finally meet them.",
+    name: "Stefan",
   },
   {
     quote:
-      "Music and vibrations are such a powerful f*cking medicine. Wow, I felt alive.",
+      "He creates a safe setting and makes you feel like you belong there.",
+    name: "Robert",
+  },
+  {
+    quote:
+      "Safest 1:1 experience ever! Thanks to your guidance, safety, compassion and beautiful voice, I got to meet it on a deeper level than I ever did.",
     name: "Thomas",
   },
   {
     quote:
-      "One of the most powerful breathwork and sound journeys I've experienced.",
-    name: "Faried",
+      "I truly went on a beautiful visual emotional journey that helped me have more confidence in my current process! And afterwards, I had so much more energy!",
+    name: "Phie",
+  },
+  {
+    quote: "I didn't realise how much I needed this until afterwards.",
+    name: "Ella",
+  },
+  {
+    quote:
+      "Noah guided me through my inner world with his relaxing voice and his beautiful music.",
+    name: "Calvin",
+  },
+  {
+    quote:
+      "His music and presence and space holding made me feel so safe and calm and open.",
+    name: "Ine",
   },
 ];
 

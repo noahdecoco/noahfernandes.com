@@ -2,6 +2,7 @@ import FaqSection from "../../components/FaqSection";
 import { newsletterEnabled } from "../../components/forms/NewsletterForm";
 import PageLayout from "../../components/layout/PageLayout";
 import ReviewsSection from "../../components/ReviewsSection";
+import { GOOGLE_REVIEWS_URL } from "../../config";
 import { useEvents, usePastEvents } from "../../hooks/useEvents";
 import { FAQS, REVIEWS } from "./content";
 import About from "./sections/About";
@@ -23,7 +24,11 @@ export default function HomePage() {
       <Offerings />
       <Events events={events} past={pastEvents} />
       <Watch />
-      <ReviewsSection kicker="From Safe and Sound Journeys" reviews={REVIEWS} />
+      <ReviewsSection
+        kicker="From private journeys"
+        reviews={REVIEWS}
+        link={{ label: "Read all reviews on Google", href: GOOGLE_REVIEWS_URL }}
+      />
       <Listen />
       {newsletterEnabled && <NewsletterBand />}
       <About />
