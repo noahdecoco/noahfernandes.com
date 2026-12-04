@@ -7,7 +7,7 @@ const FORMSPREE_ID = "mvkzdzqn";
 const EVENT_TYPES = [
   "Sound journey (incl. retreat or ceremony)",
   "Live-looping set (dance, festival, venue)",
-  "Tribe Session (workshop)",
+  "Tribe Gathering (workshop or circle)",
   "Private session",
   "Something else",
 ];

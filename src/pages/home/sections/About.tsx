@@ -50,7 +50,7 @@ export default function About() {
             </a>
             , sound journeys where live music holds the container for inner
             healing. As a facilitator, he also guides
-            Tribe Sessions, workshops where people find their own sound and
+            Tribe Gatherings, where people find their own sound and
             make music together. He is also a trained parts-work
             practitioner (Internal Family Systems), and brings this into his
             private sound journeys. For Noah, it's all about connection,

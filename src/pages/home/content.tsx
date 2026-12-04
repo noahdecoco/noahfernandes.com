@@ -54,16 +54,16 @@ export const PRIVATE_JOURNEY = {
 export const OFFERINGS: Offering[] = [
   {
     title: "Group Sound Journeys",
-    body: "Immersive, slowly unfolding live music that holds space for people while they journey inward, on its own or woven into breathwork, ceremonies and retreats.",
+    body: "Immersive, slowly unfolding live music that guides small groups on an inward journey, on its own or woven into breathwork, ceremonies and retreats.",
     link: { label: "Safe and Sound Journeys", href: JOURNEYS_PATH },
   },
   {
     title: "Live-Looping Sets",
-    body: "Improvised sets made for dancing and movement, at ecstatic dances, festivals and venues, carrying the people from stillness to release and back again.",
+    body: "Improvised sets with a looper and live instruments, for ecstatic dances, festivals, events and venues, carrying the crowd on an evolving musical journey.",
   },
   {
-    title: "Tribe Sessions",
-    body: "Workshops where people connect through the power of music and rhythm, with voice, body percussion and unplugged instruments.",
+    title: "Tribe Gatherings",
+    body: "Workshops and circles where we connect as a tribe through the power of music and rhythm, with voice, body percussion and unplugged instruments.",
   },
 ];
 
@@ -113,7 +113,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Can I book Noah for my event or retreat?",
-    a: "Yes. Fill in the form below with the date, location, type of session and number of people, and Noah will take it from there. He can also pair a sound journey with a Tribe Session, so your group gets to journey with the music and make it too.",
+    a: "Yes. Fill in the form below with the date, location, type of session and number of people, and Noah will take it from there. He can also pair a sound journey with a Tribe Gathering, so your group gets to journey with the music and make it too.",
   },
   {
     q: "Does Noah offer private sessions?",
