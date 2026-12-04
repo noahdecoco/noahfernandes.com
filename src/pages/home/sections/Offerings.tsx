@@ -1,8 +1,9 @@
 import offeringsImage from "../../../assets/journey-room-mats.jpg";
 import Section from "../../../components/layout/Section";
 import SectionTitle from "../../../components/layout/SectionTitle";
-import Wave from "../../../components/Wave";
+import JourneyShift from "../../../components/JourneyShift";
 import { external } from "../../../lib/links";
+import { JOURNEYS_PATH } from "../../../config";
 import { primaryButton } from "../../../styles";
 import { OFFERINGS, PRIVATE_JOURNEY } from "../content";
 
@@ -27,25 +28,19 @@ export default function Offerings() {
           <p className="font-body text-bone/75 text-base sm:text-lg leading-relaxed mt-5">
             {p.body}
           </p>
-          <a href="/#contact" className={`${primaryButton} mt-8`}>
-            Book a private journey
-          </a>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-4 mt-8">
+            <a href="/#contact" className={primaryButton}>
+              Book a private journey
+            </a>
+            <a
+              href={JOURNEYS_PATH}
+              className="font-body text-ochre text-sm hover:text-bone transition-colors"
+            >
+              More about private journeys →
+            </a>
+          </div>
         </div>
-        <div className="border-l-2 border-ochre/60 bg-bark/50 backdrop-blur-sm p-6 sm:p-8">
-          <p className="font-body text-bone/50 text-xs uppercase tracking-[0.3em]">
-            You might arrive
-          </p>
-          <p className="font-display italic text-bone/55 text-xl sm:text-2xl leading-snug mt-3">
-            {p.from.join("\u00a0· ")}
-          </p>
-          <Wave className="h-5 my-6 text-ochre/70" />
-          <p className="font-body text-ochre/80 text-xs uppercase tracking-[0.3em]">
-            And leave with
-          </p>
-          <p className="font-display italic text-bone text-2xl sm:text-3xl leading-snug mt-3">
-            {p.to.join("\u00a0· ")}
-          </p>
-        </div>
+        <JourneyShift />
       </div>
 
       {/* the other offerings */}

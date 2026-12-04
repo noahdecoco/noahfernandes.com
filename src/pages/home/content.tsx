@@ -1,7 +1,6 @@
 import type { Faq } from "../../components/FaqSection";
 import type { Review } from "../../components/ReviewsSection";
-import { JOURNEYS_PATH } from "../../config";
-import { inlineLink } from "../../styles";
+import { HIPSY_URL } from "../../config";
 
 // edit this file to change the home page's videos, offerings, reviews and FAQ
 // (contact details, socials and menus live in src/config.ts)
@@ -27,7 +26,7 @@ export type Offering = {
 // the main offer, shown large at the top of Offerings
 export const PRIVATE_JOURNEY = {
   title: "Private Sound Journeys",
-  body: "A journey for you alone, or for you and the people close to you, shaped around where you are right now. Noah combines live sound and music with parts-work (Internal Family Systems), guiding you through that state and towards something new.",
+  body: "A one-on-one journey, shaped around where you are right now. Noah combines live sound and music with parts-work (Internal Family Systems), guiding you through that state and towards something new.",
   // how people often arrive, and what they leave with
   from: [
     "tired",
@@ -55,7 +54,7 @@ export const OFFERINGS: Offering[] = [
   {
     title: "Group Sound Journeys",
     body: "Immersive, slowly unfolding live music that guides small groups on an inward journey, on its own or woven into breathwork, ceremonies and retreats.",
-    link: { label: "Safe and Sound Journeys", href: JOURNEYS_PATH },
+    link: { label: "Upcoming group journeys on Hipsy", href: HIPSY_URL },
   },
   {
     title: "Live-Looping Sets",
@@ -108,6 +107,10 @@ export const REVIEWS: Review[] = [
 
 export const FAQS: Faq[] = [
   {
+    q: "How do I book a private journey?",
+    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time, at his space in Amsterdam or in your own home.',
+  },
+  {
     q: "What kind of music does Noah play?",
     a: "Mostly live looping, layering sounds in the moment. Every set is shaped by the people who are there, so no two are the same.",
   },
@@ -116,30 +119,12 @@ export const FAQS: Faq[] = [
     a: "Yes. Fill in the form below with the date, location, type of session and number of people, and Noah will take it from there. He can also pair a sound journey with a Tribe Gathering, so your group gets to journey with the music and make it too.",
   },
   {
-    q: "Does Noah offer private sessions?",
-    a: 'Yes. Alongside events, Noah offers private sessions for individuals, couples and small groups, such as a sound journey or a private ceremony. Choose "Private session" in the form below and share what you\'re looking for.',
-  },
-  {
     q: "Where is Noah from?",
     a: "Noah is originally from Goa, India, and is mixed: half Indian, half French. He has lived in India and Singapore, and is now based in Amsterdam. If your event is elsewhere, get in touch to see what's possible.",
   },
   {
     q: "Does Noah bring his own equipment?",
     a: "Yes, he brings his own instruments and looping setup. Get in touch for his tech rider, so you know exactly what he needs from the venue.",
-  },
-  {
-    q: "Does Noah consider plant medicine a drug?",
-    a: (
-      <>
-        No. When plant medicine is used consciously, with intention and in a
-        held ceremonial setting, Noah sees it as medicine, not a drug. Through{" "}
-        <a href={JOURNEYS_PATH} className={inlineLink}>
-          Safe and Sound Journeys
-        </a>
-        , he occasionally holds gentle ceremonies with truffle tea, which is
-        legal in the Netherlands.
-      </>
-    ),
   },
   {
     q: "How can I hear Noah's music first?",

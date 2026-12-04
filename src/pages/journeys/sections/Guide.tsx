@@ -23,13 +23,12 @@ export default function Guide() {
           </SectionTitle>
           <p>
             Safe and Sound Journeys was founded in 2024 by Noah Fernandes, an
-            Amsterdam-based sound journey guide. He guides the journeys,
-            often together with guest practitioners.
+            Amsterdam-based sound journey guide and trained parts-work
+            practitioner (Internal Family Systems).
           </p>
           <p>
-            Noah plays voice, flute, guitar, drums and instruments collected on
-            his travels, live and in the moment, so every journey sounds
-            different and follows the people who are there.
+            The music is played live and in the moment, so every journey
+            sounds different and follows the person who is there.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <a href="/#about" className={ghostButton}>

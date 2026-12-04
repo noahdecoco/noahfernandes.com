@@ -1,7 +1,15 @@
-import roomImage from "../../../assets/journey-room-blankets.jpg";
+import guitarImage from "../../../assets/journey-guitar-close.jpg";
+import talkImage from "../../../assets/journey-conversation.jpg";
 import Section from "../../../components/layout/Section";
 import SectionTitle from "../../../components/layout/SectionTitle";
-import { STEPS } from "../content";
+import { PRACTICAL, STEPS } from "../content";
+
+// the practical details, in the order shown. price is hidden while empty.
+const DETAILS = [
+  { label: "Length", value: PRACTICAL.length },
+  { label: "Where", value: PRACTICAL.where },
+  { label: "Price", value: PRACTICAL.price },
+].filter((d) => d.value);
 
 export default function WhatToExpect() {
   return (
@@ -32,13 +40,33 @@ export default function WhatToExpect() {
           </li>
         ))}
       </ol>
+      <dl className="grid gap-6 sm:grid-cols-2 mt-14 pt-10 border-t border-bone/10">
+        {DETAILS.map((d) => (
+          <div key={d.label}>
+            <dt className="font-body text-ochre/80 text-xs uppercase tracking-[0.3em]">
+              {d.label}
+            </dt>
+            <dd className="font-body text-bone/75 text-base leading-relaxed mt-2">
+              {d.value}
+            </dd>
+          </div>
+        ))}
+      </dl>
       </div>
-      <img
-        src={roomImage}
-        alt="A canal-side room with mats, blankets and candles laid out on a wooden floor"
-        loading="lazy"
-        className="-mx-6 w-[calc(100%+3rem)] max-w-none md:mx-0 md:w-[calc(100%+4rem)] lg:w-[calc(100%+10rem)] md:mt-32 aspect-[4/5] object-cover md:sticky md:top-24"
-      />
+      <div className="space-y-6 md:space-y-10 -mx-6 w-[calc(100%+3rem)] md:mx-0 md:w-[calc(100%+4rem)] lg:w-[calc(100%+10rem)] md:mt-32">
+        <img
+          src={talkImage}
+          alt="Noah sitting on the floor talking with someone before a journey"
+          loading="lazy"
+          className="w-full aspect-[4/3] object-cover"
+        />
+        <img
+          src={guitarImage}
+          alt="Noah playing guitar beside someone lying on a mat with an eye mask"
+          loading="lazy"
+          className="w-full aspect-square object-cover"
+        />
+      </div>
       </div>
     </Section>
   );

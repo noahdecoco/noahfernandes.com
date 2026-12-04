@@ -3,8 +3,8 @@ import { parseCsv } from "./csv";
 // paste the "Publish to web" CSV link of the events Google Sheet here.
 // columns (row 1): Date | Time | Title | Type | Venue | City | Link | Publish | Private
 // Date must be year-month-day, e.g. 2026-11-14. Past events move to the Past tab automatically.
-// Type: Journey, Ceremony, Breathwork, Movement, Set, Workshop or Festival. The first four
-// also appear on the Journeys page; every event appears on the home page.
+// Type: Journey, Ceremony, Breathwork, Movement, Set, Workshop or Festival.
+// Every event appears on the home page.
 // Publish: a checkbox (or yes / x); unticked rows stay hidden. Without the column, every row shows.
 // Private: a checkbox (or yes / x); the event shows with a "Private" label instead of a link or Notify me.
 export const EVENTS_CSV_URL =

@@ -44,18 +44,18 @@ export const SOCIALS = [
 // links start with "/" so they work from every page: on the home page they
 // just scroll, from another page they go home and land on the section
 export const NAV = [
-  { label: "Events", href: "/#events" },
+  { label: "Private Journeys", href: JOURNEYS_PATH },
   { label: "Live-Looping Sets", href: "/#watch" },
   { label: "Studio", href: "/#listen" },
-  { label: "Journeys", href: JOURNEYS_PATH },
+  { label: "Events", href: "/#events" },
   { label: "About", href: "/#about" },
 ];
 
 export const FOOTER_LINKS = [
-  { label: "Events", href: "/#events" },
+  { label: "Private Journeys", href: JOURNEYS_PATH },
   { label: "Live-Looping Sets", href: "/#watch" },
   { label: "Studio", href: "/#listen" },
-  { label: "Journeys", href: JOURNEYS_PATH },
+  { label: "Events", href: "/#events" },
   { label: "About", href: "/#about" },
   { label: "FAQ", href: "/#faq" },
   { label: "Book", href: "/#contact" },

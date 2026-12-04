@@ -22,13 +22,13 @@ export default function HomePage() {
     <PageLayout page="home" cta={{ label: "Book", href: "/#contact" }}>
       <Hero />
       <Offerings />
-      <Events events={events} past={pastEvents} />
-      <Watch />
       <ReviewsSection
         kicker="From private journeys"
         reviews={REVIEWS}
         link={{ label: "Read all reviews on Google", href: GOOGLE_REVIEWS_URL }}
       />
+      <Watch />
+      <Events events={events} past={pastEvents} />
       <Listen />
       {newsletterEnabled && <NewsletterBand />}
       <About />
