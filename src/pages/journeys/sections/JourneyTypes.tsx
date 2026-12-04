@@ -19,12 +19,6 @@ export default function JourneyTypes() {
             key={j.title}
             className={`border-l border-ochre/30 pl-6 ${i % 2 ? "sm:mt-20 sm:-mb-20" : ""}`}
           >
-            <span
-              aria-hidden="true"
-              className="block font-display italic text-ochre/50 text-5xl leading-none mb-4"
-            >
-              {["i", "ii", "iii", "iv", "v", "vi"][i]}
-            </span>
             <h3 className="font-display italic text-bone text-2xl sm:text-3xl leading-tight">
               {j.title}
             </h3>

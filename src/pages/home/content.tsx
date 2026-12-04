@@ -24,9 +24,36 @@ export type Offering = {
   link?: { label: string; href: string };
 };
 
+// the main offer, shown large at the top of Offerings
+export const PRIVATE_JOURNEY = {
+  title: "Private Sound Journeys",
+  body: "A journey for you alone, or for you and the people close to you, shaped around where you are right now. Through live sound and music, you are guided through that state and towards something new.",
+  // how people often arrive, and what they leave with
+  from: [
+    "tired",
+    "foggy",
+    "anxious",
+    "stressed",
+    "stuck in your head",
+    "indecisive",
+    "disconnected from your emotions",
+  ],
+  to: [
+    "clarity",
+    "calm",
+    "connection",
+    "playfulness",
+    "creativity",
+    "confidence",
+    "new energy",
+    "hope",
+  ],
+};
+
+// the other offerings, in a row below
 export const OFFERINGS: Offering[] = [
   {
-    title: "Sound Journeys",
+    title: "Group Sound Journeys",
     body: "Immersive, slowly unfolding live music that holds space for people while they journey inward, on its own or woven into breathwork, ceremonies and retreats.",
     link: { label: "Safe and Sound Journeys", href: JOURNEYS_PATH },
   },
