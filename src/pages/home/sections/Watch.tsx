@@ -12,7 +12,7 @@ export default function Watch() {
     <Section id="watch" image={watchImage} overlay="bg-bark/85">
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2 mb-12 sm:mb-16">
         <SectionTitle kicker="On YouTube" align="left" spacing="mb-0">
-          Live Sets
+          Live-Looping Sets
         </SectionTitle>
         <a
           href={YOUTUBE_URL}
