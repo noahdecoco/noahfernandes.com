@@ -43,7 +43,7 @@ export default function About() {
           </p>
           <p>
             Noah plays sound journeys, on their own or within breathwork,
-            ceremonies and retreats, and live sets for dancing. In 2024 he
+            ceremonies and retreats, and live-looping sets for dancing. In 2024 he
             founded{" "}
             <a href={JOURNEYS_PATH} className={inlineLink}>
               Safe and Sound Journeys

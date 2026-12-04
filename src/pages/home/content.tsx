@@ -58,7 +58,7 @@ export const OFFERINGS: Offering[] = [
     link: { label: "Safe and Sound Journeys", href: JOURNEYS_PATH },
   },
   {
-    title: "Live Sets",
+    title: "Live-Looping Sets",
     body: "Improvised sets made for dancing and movement, at ecstatic dances, festivals and venues, carrying the people from stillness to release and back again.",
   },
   {
@@ -143,6 +143,6 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How can I hear Noah's music first?",
-    a: "Watch his live looping sessions on YouTube below, or listen to his studio recordings on Spotify.",
+    a: "Watch his live-looping sets on YouTube below, or listen to his studio productions on Spotify.",
   },
 ];
