@@ -27,7 +27,7 @@ export default function Hero() {
           Noah Fernandes
         </h1>
         <p className="font-body text-bone/85 text-base sm:text-xl leading-relaxed text-balance mt-8 max-w-2xl mx-auto">
-          Through the power of sound and music, I take you from where you are,
+          Through the power of sound and music, I guide you from where you are,
           to where you want to be.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
