@@ -2,7 +2,7 @@ import { parseCsv } from "./csv";
 
 // paste the "Publish to web" CSV link of the events Google Sheet here.
 // columns (row 1): Date | Time | Title | Type | Venue | City | Link | Publish | Private
-// Date must be year-month-day, e.g. 2026-11-14. Past events are hidden automatically.
+// Date must be year-month-day, e.g. 2026-11-14. Past events move to the Past tab automatically.
 // Type: Journey, Ceremony, Breathwork, Movement, Set, Workshop or Festival. The first four
 // also appear on the Journeys page; every event appears on the home page.
 // Publish: a checkbox (or yes / x); unticked rows stay hidden. Without the column, every row shows.
@@ -23,6 +23,8 @@ export type EventItem = {
 
 // only used while developing locally without a sheet, so the section can be previewed
 export const SAMPLE_CSV = `Date,Time,Title,Type,Venue,City,Link,Publish,Private
+2025-10-04,20:00,Autumn Sound Journey,Journey,Sample venue,Amsterdam,,TRUE
+2025-12-13,19:00,Tribe Session,Workshop,Sample venue,Amsterdam,,TRUE
 2099-11-14,19:30,Tribe Session,Workshop,Sample venue,Amsterdam,https://example.com,TRUE
 2099-11-22,20:00,Ecstatic Dance,Set,Sample venue,Amsterdam,,TRUE
 2099-11-30,20:00,Draft event,Set,,Amsterdam,,FALSE
@@ -51,9 +53,6 @@ export function toEvents(text: string): EventItem[] {
     idx.publish < 0 || isTicked(get(r, idx.publish));
   const get = (r: string[], i: number) => (i >= 0 ? (r[i] ?? "").trim() : "");
 
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-
   return rows
     .filter(isPublished)
     .map((r) => {
@@ -69,6 +68,13 @@ export function toEvents(text: string): EventItem[] {
         private: isTicked(get(r, idx.private)),
       };
     })
-    .filter((e) => e.title && !isNaN(e.date.getTime()) && e.date >= today)
+    .filter((e) => e.title && !isNaN(e.date.getTime()))
     .sort((a, b) => a.date.getTime() - b.date.getTime());
+}
+
+// an event counts as past from the day after it took place
+export function isPast(e: EventItem): boolean {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  return e.date < today;
 }

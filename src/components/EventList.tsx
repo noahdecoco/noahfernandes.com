@@ -3,7 +3,14 @@ import type { EventItem } from "../lib/events";
 import { newsletterEnabled } from "./forms/NewsletterForm";
 import NotifyDialog from "./forms/NotifyDialog";
 
-export default function EventList({ events }: { events: EventItem[] }) {
+// `past` shows the year and drops the Info / Notify me buttons
+export default function EventList({
+  events,
+  past = false,
+}: {
+  events: EventItem[];
+  past?: boolean;
+}) {
   // the event whose "Notify me" pop-up is open
   const [notifyFor, setNotifyFor] = useState<string | null>(null);
 
@@ -22,6 +29,11 @@ export default function EventList({ events }: { events: EventItem[] }) {
               <p className="font-body text-ochre text-[11px] uppercase tracking-[0.2em] mt-2">
                 {e.date.toLocaleString("en-GB", { month: "short" })}
               </p>
+              {past && (
+                <p className="font-body text-bone/40 text-[11px] tracking-[0.1em] mt-1">
+                  {e.date.getFullYear()}
+                </p>
+              )}
             </div>
             <div className="flex-1 min-w-0">
               {e.type && (
@@ -43,7 +55,7 @@ export default function EventList({ events }: { events: EventItem[] }) {
                   .join(" · ")}
               </p>
             </div>
-            {e.private ? (
+            {past ? null : e.private ? (
               <span className="shrink-0 font-body text-bone/50 text-xs sm:text-sm px-4 sm:px-5 py-2">
                 Private
               </span>

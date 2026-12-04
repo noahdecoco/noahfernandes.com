@@ -1,7 +1,7 @@
 import FaqSection from "../../components/FaqSection";
 import PageLayout from "../../components/layout/PageLayout";
 import ReviewsSection from "../../components/ReviewsSection";
-import { useEvents } from "../../hooks/useEvents";
+import { useEvents, usePastEvents } from "../../hooks/useEvents";
 import type { EventItem } from "../../lib/events";
 import { FAQS, JOURNEY_TYPES, REVIEWS } from "./content";
 import Guide from "./sections/Guide";
@@ -16,6 +16,7 @@ const isJourney = (e: EventItem) =>
 
 export default function JourneysPage() {
   const journeys = useEvents()?.filter(isJourney) ?? null;
+  const pastJourneys = usePastEvents()?.filter(isJourney) ?? null;
 
   return (
     <PageLayout
@@ -26,7 +27,7 @@ export default function JourneysPage() {
       <Intro />
       <JourneyTypes />
       <WhatToExpect />
-      <UpcomingJourneys events={journeys} />
+      <UpcomingJourneys events={journeys} past={pastJourneys} />
       <ReviewsSection
         kicker="From people who journeyed"
         reviews={REVIEWS}

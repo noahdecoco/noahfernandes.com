@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { EVENTS_CSV_URL, SAMPLE_CSV, toEvents, type EventItem } from "../lib/events";
+import { EVENTS_CSV_URL, isPast, SAMPLE_CSV, toEvents, type EventItem } from "../lib/events";
 
 // one request per page load, shared by every component that asks for events
 // (the header needs them for its menu, the page for its list)
@@ -17,9 +17,9 @@ function loadEvents(): Promise<EventItem[]> {
   return request;
 }
 
-// upcoming events from the Google Sheet, loaded in the browser.
+// every published event from the Google Sheet, loaded in the browser.
 // null while the sheet is still loading, so pages don't flash an empty state.
-export function useEvents(): EventItem[] | null {
+function useAllEvents(): EventItem[] | null {
   const [events, setEvents] = useState<EventItem[] | null>(null);
 
   useEffect(() => {
@@ -31,4 +31,14 @@ export function useEvents(): EventItem[] | null {
   }, []);
 
   return events;
+}
+
+// upcoming events, soonest first
+export function useEvents(): EventItem[] | null {
+  return useAllEvents()?.filter((e) => !isPast(e)) ?? null;
+}
+
+// past events, most recent first
+export function usePastEvents(): EventItem[] | null {
+  return useAllEvents()?.filter(isPast).reverse() ?? null;
 }
