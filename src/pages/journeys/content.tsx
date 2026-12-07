@@ -9,7 +9,7 @@ import { inlineLink } from "../../styles";
 export const PRACTICAL = {
   length: "1.5 to 2 hours, including the conversation before and after",
   where: "At Noah's space in Amsterdam Noord. Home visits on request, for an additional fee",
-  price: "€150 per session, introductory offer (regular price €200)",
+  price: "€150 per session, introductory offer until 31 March 2027 (then €200)",
 };
 
 export const STEPS = [
