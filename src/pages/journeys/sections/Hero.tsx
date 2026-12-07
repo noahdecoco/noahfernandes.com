@@ -21,13 +21,11 @@ export default function Hero() {
         </p>
         <h1 className="font-display italic text-bone mt-5 text-4xl sm:text-6xl lg:text-7xl leading-tight max-w-4xl mx-auto">
           Let the music <br className="sm:hidden" />
-          guide you,
-          <br />
-          so you can let go
+          guide you
         </h1>
-        <p className="font-body text-bone/85 text-base sm:text-xl leading-relaxed mt-8 max-w-2xl mx-auto">
-          Private one-on-one sound journeys, at Noah's space in Amsterdam
-          or in your own home.
+        <p className="font-body text-bone/85 text-base sm:text-xl leading-relaxed mt-8 max-w-2xl mx-auto text-balance">
+          Private one-on-one sound journeys, at Noah's space in
+          Amsterdam Noord.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
           <a href="/#contact" className={`${primaryButton} w-full sm:w-auto`}>

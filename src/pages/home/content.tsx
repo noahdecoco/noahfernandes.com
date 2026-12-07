@@ -1,6 +1,5 @@
 import type { Faq } from "../../components/FaqSection";
 import type { Review } from "../../components/ReviewsSection";
-import { HIPSY_URL } from "../../config";
 
 // edit this file to change the home page's videos, offerings, reviews and FAQ
 // (contact details, socials and menus live in src/config.ts)
@@ -26,7 +25,7 @@ export type Offering = {
 // the main offer, shown large at the top of Offerings
 export const PRIVATE_JOURNEY = {
   title: "Private Sound Journeys",
-  body: "A one-on-one journey, shaped around where you are right now. Noah combines live sound and music with parts-work (Internal Family Systems), guiding you through that state and towards something new.",
+  body: "A one-on-one moment to stop and check in with yourself. To destress and listen to what's going on inside, and in that process find connection to yourself, and clarity. Noah guides you with live sound and music, combined with parts-work (Internal Family Systems).",
   // how people often arrive, and what they leave with
   from: [
     "tired",
@@ -54,7 +53,6 @@ export const OFFERINGS: Offering[] = [
   {
     title: "Group Sound Journeys",
     body: "Immersive, slowly unfolding live music that guides small groups on an inward journey, on its own or woven into breathwork, ceremonies and retreats.",
-    link: { label: "Upcoming group journeys on Hipsy", href: HIPSY_URL },
   },
   {
     title: "Live-Looping Sets",
@@ -67,7 +65,6 @@ export const OFFERINGS: Offering[] = [
 ];
 
 // short quotes from Google reviews of private sessions
-// (the journeys page keeps its own quotes from the Hipsy group events)
 export const REVIEWS: Review[] = [
   {
     quote:
@@ -108,7 +105,7 @@ export const REVIEWS: Review[] = [
 export const FAQS: Faq[] = [
   {
     q: "How do I book a private journey?",
-    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time, at his space in Amsterdam or in your own home.',
+    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time at his space in Amsterdam Noord.',
   },
   {
     q: "What kind of music does Noah play?",

@@ -1,8 +1,7 @@
 import Section from "../../../components/layout/Section";
-import { HIPSY_URL } from "../../../config";
 import { ghostButton } from "../../../styles";
 
-// group journeys are booked on Hipsy, so this only points there
+// group journeys are only mentioned here; people ask or follow the newsletter
 export default function GroupJourneys() {
   return (
     <Section
@@ -17,18 +16,18 @@ export default function GroupJourneys() {
             Group journeys
           </h2>
           <p className="font-body text-bone/70 text-base sm:text-lg leading-relaxed mt-4">
-            Group sound journeys, breathwork concerts and movement sessions
-            are listed on Hipsy, where you can book a place.
+            Noah also holds group sound journeys. Get in touch for more
+            information, or sign up for the newsletter to stay up to date.
           </p>
         </div>
-        <a
-          href={HIPSY_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={`${ghostButton} self-start md:self-auto shrink-0`}
-        >
-          Upcoming group journeys on Hipsy
-        </a>
+        <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+          <a href="/#contact" className={`${ghostButton} justify-center text-center`}>
+            Get in touch
+          </a>
+          <a href="/#newsletter" className={`${ghostButton} justify-center text-center`}>
+            Sign up for the newsletter
+          </a>
+        </div>
       </div>
     </Section>
   );

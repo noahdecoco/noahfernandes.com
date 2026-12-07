@@ -1,16 +1,15 @@
 import type { Faq } from "../../components/FaqSection";
-import { HIPSY_URL } from "../../config";
 import { inlineLink } from "../../styles";
 
 // edit this file to change the Safe and Sound Journeys page,
-// which is about private journeys. group journeys live on Hipsy.
+// which is about private journeys.
 
 // the practical details, shown in a row under "What to Expect".
 // leave price empty ("") to hide it.
 export const PRACTICAL = {
   length: "1.5 to 2 hours, including the conversation before and after",
-  where: "At Noah's space in Amsterdam, or in your own home",
-  price: "",
+  where: "At Noah's space in Amsterdam Noord. Home visits on request, for an additional fee",
+  price: "€150 per session, introductory offer (regular price €200)",
 };
 
 export const STEPS = [
@@ -20,7 +19,7 @@ export const STEPS = [
   },
   {
     title: "Set an intention",
-    body: "Together we name what you're carrying and what you'd like to explore, so the journey can be shaped around it.",
+    body: "Together we name what you're carrying and what you'd like to explore, so the journey can be shaped around\u00a0it.",
   },
   {
     title: "Journey",
@@ -34,6 +33,10 @@ export const STEPS = [
 
 export const FAQS: Faq[] = [
   {
+    q: "What is the difference between a sound bath and a sound journey?",
+    a: "In a sound bath, you lie down and let the sound of instruments like singing bowls and gongs wash over you. It's mostly about rest, relaxation and letting go. A sound journey goes a step further: the music moves with you and Noah guides you inward, so there's room for exploration and insight, not only rest. In a private journey this is combined with parts-work, so you can listen to what's going on inside and find connection and clarity.",
+  },
+  {
     q: "Do I need any experience?",
     a: "No. Most people come without having done anything like this before. Everything is explained at the start, and you can go at your own pace.",
   },
@@ -43,23 +46,25 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What should I bring?",
-    a: "Comfortable clothes and some water. Mats, cushions and blankets are there. If the journey is at your home, all you need is a quiet space where you can lie down.",
+    a: "Nothing at all. Mats, cushions, blankets, tea and water are all there. Just wear something comfortable.",
+  },
+  {
+    q: "Do you also guide truffle journeys?",
+    a: "On occasion, Noah also guides truffle journeys. If this is something that interests you, get in touch and we can see together whether working with truffles is good for you.",
   },
   {
     q: "Do you also hold group journeys?",
     a: (
       <>
-        Yes. Group sound journeys, breathwork concerts and movement sessions
-        are listed on{" "}
-        <a
-          href={HIPSY_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={inlineLink}
-        >
-          Hipsy
-        </a>
-        , where you can book a place.
+        Yes.{" "}
+        <a href="/#contact" className={inlineLink}>
+          Get in touch
+        </a>{" "}
+        for more information, or{" "}
+        <a href="/#newsletter" className={inlineLink}>
+          sign up for the newsletter
+        </a>{" "}
+        to stay up to date.
       </>
     ),
   },

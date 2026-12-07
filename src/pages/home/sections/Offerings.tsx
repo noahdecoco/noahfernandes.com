@@ -7,9 +7,6 @@ import { JOURNEYS_PATH } from "../../../config";
 import { primaryButton } from "../../../styles";
 import { OFFERINGS, PRIVATE_JOURNEY } from "../content";
 
-// the other offerings step down a little, like notes on a stave
-const STAGGER = ["md:mt-0", "md:mt-10", "md:mt-20"];
-
 export default function Offerings() {
   const p = PRIVATE_JOURNEY;
 
@@ -45,11 +42,8 @@ export default function Offerings() {
 
       {/* the other offerings */}
       <div className="grid gap-12 md:grid-cols-3 md:gap-10 mt-20 sm:mt-28">
-        {OFFERINGS.map((o, i) => (
-          <div
-            key={o.title}
-            className={`border-l border-ochre/30 pl-6 ${STAGGER[i] ?? ""}`}
-          >
+        {OFFERINGS.map((o) => (
+          <div key={o.title} className="border-l border-ochre/30 pl-6">
             <h3 className="font-display italic text-bone text-2xl leading-tight">
               {o.title}
             </h3>
@@ -68,6 +62,18 @@ export default function Offerings() {
           </div>
         ))}
       </div>
+
+      {/* one way to hear about all the group events */}
+      <p className="font-body text-bone/70 text-base leading-relaxed mt-16 sm:mt-24 max-w-2xl">
+        Hear about upcoming group journeys, live-looping sets and Tribe
+        Gatherings first.{" "}
+        <a
+          href="/#newsletter"
+          className="text-ochre hover:text-bone transition-colors whitespace-nowrap"
+        >
+          Sign up for the newsletter →
+        </a>
+      </p>
     </Section>
   );
 }
