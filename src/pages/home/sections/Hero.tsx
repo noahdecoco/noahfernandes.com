@@ -27,8 +27,8 @@ export default function Hero() {
           Noah Fernandes
         </h1>
         <p className="font-body text-bone/85 text-base sm:text-xl leading-relaxed text-balance mt-8 max-w-2xl mx-auto">
-          Through the power of sound and music, I guide you to stop and check
-          in with yourself, and find connection and clarity.
+          Through the power of sound and music, I guide you to slow down and
+          reset, and find connection and clarity.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
           <a href="/#contact" className={`${primaryButton} w-full sm:w-auto`}>

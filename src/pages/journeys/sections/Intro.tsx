@@ -10,7 +10,7 @@ export default function Intro() {
     >
       <div className="max-w-3xl mx-auto text-center font-display italic text-bone/90 text-xl sm:text-3xl leading-snug text-balance">
         <p>
-          A moment to stop and check in with yourself. To destress and
+          A moment to slow down and reset. To destress and
           listen to what's going on inside, and in that process find
           connection to yourself, and clarity.
         </p>
@@ -26,7 +26,7 @@ export default function Intro() {
           Is this for you?
         </p>
         <p className="font-display italic text-bone text-2xl sm:text-4xl leading-tight mt-4 text-balance">
-          Especially if you're burnt out, heading towards it, or recovering from it
+          Especially if you're feeling burnt out, heading towards it, or recovering from it
         </p>
         <p className="font-body text-bone/75 text-base sm:text-lg leading-relaxed mt-6 text-balance">
           You want to relax, but can't. Your mind won't stop thinking. You

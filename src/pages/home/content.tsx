@@ -25,7 +25,7 @@ export type Offering = {
 // the main offer, shown large at the top of Offerings
 export const PRIVATE_JOURNEY = {
   title: "Private Sound Journeys",
-  body: "A one-on-one moment to stop and check in with yourself. To destress and listen to what's going on inside, and in that process find connection to yourself, and clarity. Noah guides you with live sound and music, combined with parts-work (Internal Family Systems).",
+  body: "A one-on-one moment to slow down and reset. To destress and listen to what's going on inside, and in that process find connection to yourself, and clarity. Noah guides you with live sound and music, combined with parts-work (Internal Family Systems).",
   // how people often arrive, and what they leave with
   from: [
     "tired",
