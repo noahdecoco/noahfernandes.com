@@ -24,8 +24,7 @@ export default function Hero() {
           guide you
         </h1>
         <p className="font-body text-bone/85 text-base sm:text-xl leading-relaxed mt-8 max-w-2xl mx-auto text-balance">
-          Private one-on-one sound journeys, at Noah's space in
-          Amsterdam Noord.
+          Private one-on-one sound journeys in Amsterdam Noord.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
           <a href="/#contact" className={`${primaryButton} w-full sm:w-auto`}>

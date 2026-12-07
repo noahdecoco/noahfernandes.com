@@ -37,6 +37,10 @@ export const FAQS: Faq[] = [
     a: "In a sound bath, you lie down and let the sound of instruments like singing bowls and gongs wash over you. It's mostly about rest, relaxation and letting go. A sound journey goes a step further: the music moves with you and Noah guides you inward, so there's room for exploration and insight, not only rest. In a private journey this is combined with parts-work, so you can listen to what's going on inside and find connection and clarity.",
   },
   {
+    q: "Why music?",
+    a: "Music reaches places that words often can't. When your mind won't stop thinking, talking about it can keep you in your head. Music gives the mind something to rest on, so you can slow down and feel what's there. And because Noah plays live, the music follows you in the moment, instead of a fixed recording.",
+  },
+  {
     q: "Do I need any experience?",
     a: "No. Most people come without having done anything like this before. Everything is explained at the start, and you can go at your own pace.",
   },
@@ -50,7 +54,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Do you also guide truffle journeys?",
-    a: "On occasion, Noah also guides truffle journeys. If this is something that interests you, get in touch and we can see together whether working with truffles is good for you.",
+    a: "Yes, depending on the person and their situation. If this is something that interests you, get in touch and we can see together whether working with truffles is good for you.",
   },
   {
     q: "Do you also hold group journeys?",

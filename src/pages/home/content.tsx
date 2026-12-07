@@ -105,7 +105,7 @@ export const REVIEWS: Review[] = [
 export const FAQS: Faq[] = [
   {
     q: "How do I book a private journey?",
-    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time at his space in Amsterdam Noord.',
+    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time.',
   },
   {
     q: "What kind of music does Noah play?",
