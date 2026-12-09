@@ -43,15 +43,14 @@ export default function About() {
           </p>
           <p>
             Noah plays sound journeys, on their own or within breathwork,
-            ceremonies and retreats, and live-looping sets for dancing. In 2024 he
+            ceremonies and retreats, and live-looping journeys that move bigger
+            crowds. In 2024 he
             founded{" "}
             <a href={JOURNEYS_PATH} className={inlineLink}>
               Safe and Sound Journeys
             </a>
             , sound journeys where live music holds the container for inner
-            healing. As a facilitator, he also guides
-            Tribe Gatherings, where people find their own sound and
-            make music together. He is also a trained parts-work
+            healing. He is also a trained parts-work
             practitioner (Internal Family Systems), and brings this into his
             private sound journeys. For Noah, it's all about connection,
             through the beautiful power of music and sound: with ourselves,

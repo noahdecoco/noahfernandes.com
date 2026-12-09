@@ -12,13 +12,16 @@ export default function Offerings() {
 
   return (
     <Section id="offerings" image={offeringsImage} overlay="bg-bark/85">
-      <SectionTitle kicker="Where the music lives" align="left">
-        Offerings
+      <SectionTitle kicker="From one person to a festival crowd" align="left">
+        Sound Journeys
       </SectionTitle>
 
       {/* the main offer: private journeys, with the shift they make */}
       <div className="grid gap-10 md:grid-cols-2 md:gap-16 items-center">
         <div>
+          <p className="font-body text-ochre/80 text-xs uppercase tracking-[0.3em] mb-3">
+            Just you
+          </p>
           <h3 className="font-display italic text-bone text-3xl sm:text-5xl leading-tight">
             {p.title}
           </h3>
@@ -40,10 +43,13 @@ export default function Offerings() {
         <JourneyShift />
       </div>
 
-      {/* the other offerings */}
-      <div className="grid gap-12 md:grid-cols-3 md:gap-10 mt-20 sm:mt-28">
+      {/* the same journeys, for groups and crowds */}
+      <div className="grid gap-12 md:grid-cols-2 md:gap-16 mt-20 sm:mt-28">
         {OFFERINGS.map((o) => (
           <div key={o.title} className="border-l border-ochre/30 pl-6">
+            <p className="font-body text-ochre/80 text-xs uppercase tracking-[0.3em] mb-3">
+              {o.size}
+            </p>
             <h3 className="font-display italic text-bone text-2xl leading-tight">
               {o.title}
             </h3>
@@ -65,8 +71,7 @@ export default function Offerings() {
 
       {/* one way to hear about all the group events */}
       <p className="font-body text-bone/70 text-base leading-relaxed mt-16 sm:mt-24 max-w-2xl">
-        Hear about upcoming group journeys, live-looping sets and Tribe
-        Gatherings first.{" "}
+        Hear about upcoming group journeys and events first.{" "}
         <a
           href="/#newsletter"
           className="text-ochre hover:text-bone transition-colors whitespace-nowrap"

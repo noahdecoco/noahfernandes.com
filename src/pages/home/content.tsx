@@ -17,12 +17,13 @@ export const VIDEOS: Video[] = [
 ];
 
 export type Offering = {
+  size: string; // who it's for, shown small above the title
   title: string;
   body: string;
   link?: { label: string; href: string };
 };
 
-// the main offer, shown large at the top of Offerings
+// the main offer, shown large at the top of Offerings (one-on-one)
 export const PRIVATE_JOURNEY = {
   title: "Private Sound Journeys",
   body: "A one-on-one moment to slow down and find what's true for you. The answer is often already inside you, but it's buried under the noise of the mind. With live sound and music, combined with parts-work (Internal Family Systems), Noah helps you quiet that noise, so you can see your next steps.",
@@ -45,19 +46,17 @@ export const PRIVATE_JOURNEY = {
   ],
 };
 
-// the other offerings, in a row below
+// the same journeys at a bigger size, in a row below
 export const OFFERINGS: Offering[] = [
   {
+    size: "A small group",
     title: "Group Sound Journeys",
-    body: "Immersive, slowly unfolding live music that guides small groups on an inward journey, on its own or woven into breathwork, ceremonies and retreats.",
+    body: "Intimate journeys for around 10 people, on their own or as part of breathwork, ceremonies and retreats.",
   },
   {
-    title: "Live-Looping Sets",
-    body: "Improvised sets with a looper and live instruments, for ecstatic dances, festivals, events and venues, carrying the crowd on an evolving musical journey.",
-  },
-  {
-    title: "Tribe Gatherings",
-    body: "Workshops and circles where we connect as a tribe through the power of music and rhythm, with voice, body percussion and unplugged instruments.",
+    size: "A big crowd",
+    title: "Live-Looping Journeys",
+    body: "The same journey music, built live with a looper, for ecstatic dances, festivals, events and venues.",
   },
 ];
 
@@ -110,7 +109,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Can I book Noah for my event or retreat?",
-    a: "Yes. Fill in the form below with the date, location, type of session and number of people, and Noah will take it from there. He can also pair a sound journey with a Tribe Gathering, so your group gets to journey with the music and make it too.",
+    a: "Yes. Fill in the form below with the date, location, type of session and number of people, and Noah will take it from there.",
   },
   {
     q: "Where is Noah from?",
