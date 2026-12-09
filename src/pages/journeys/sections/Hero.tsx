@@ -19,12 +19,18 @@ export default function Hero() {
         <p className="font-body text-[11px] sm:text-sm uppercase tracking-[0.2em] sm:tracking-[0.35em] text-bone/80">
           Safe and Sound Journeys
         </p>
-        <h1 className="font-display italic text-bone mt-5 text-4xl sm:text-6xl lg:text-7xl leading-tight max-w-4xl mx-auto">
-          Let the music <br className="sm:hidden" />
-          guide you
+        <h1 className="font-display italic text-bone mt-5 text-4xl sm:text-6xl lg:text-7xl leading-tight max-w-4xl mx-auto text-balance">
+          Find clarity on <br className="sm:hidden" />
+          your next steps
         </h1>
         <p className="font-body text-bone/85 text-base sm:text-xl leading-relaxed mt-8 max-w-2xl mx-auto text-balance">
-          Private one-on-one sound journeys in Amsterdam Noord.
+          <span className="sm:block">
+            From stuck to flow, with calm, clarity and confidence.
+          </span>{" "}
+          <span className="sm:block">
+            Private <span className="whitespace-nowrap">one-on-one</span> sound
+            journeys in Amsterdam Noord.
+          </span>
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
           <a href="/#contact" className={`${primaryButton} w-full sm:w-auto`}>

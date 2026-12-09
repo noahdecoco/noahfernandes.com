@@ -25,26 +25,23 @@ export type Offering = {
 // the main offer, shown large at the top of Offerings
 export const PRIVATE_JOURNEY = {
   title: "Private Sound Journeys",
-  body: "A one-on-one moment to slow down and reset. To destress and listen to what's going on inside, and in that process find connection to yourself, and clarity. Noah guides you with live sound and music, combined with parts-work (Internal Family Systems).",
+  body: "A one-on-one moment to slow down and find what's true for you. The answer is often already inside you, but it's buried under the noise of the mind. With live sound and music, combined with parts-work (Internal Family Systems), Noah helps you quiet that noise, so you can see your next steps.",
   // how people often arrive, and what they leave with
   from: [
-    "tired",
-    "foggy",
-    "anxious",
-    "stressed",
-    "stuck in your head",
+    "at a crossroads",
+    "stuck",
     "indecisive",
-    "disconnected from your emotions",
+    "anxious",
+    "heavy",
+    "pulled in two directions",
   ],
   to: [
-    "clarity",
+    "clarity on your next steps",
     "calm",
-    "connection",
-    "playfulness",
-    "creativity",
     "confidence",
+    "flow",
+    "movement",
     "new energy",
-    "hope",
   ],
 };
 
