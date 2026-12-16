@@ -23,7 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-# local only: full-size photo originals, design sources, one-off exports, Claude settings
-originals
-exports
+# local only: photos (originals, profile pictures, private journey shots),
+# marketing material (flyers, social posts, print, outreach), Claude settings
+photos
+marketing
 .claude

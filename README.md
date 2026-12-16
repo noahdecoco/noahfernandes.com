@@ -42,4 +42,4 @@ npm run dev
 
 Pushing to `master` builds the site and copies it to the server (`.github/workflows/deploy.yml`).
 
-`originals/` and `exports/` are local only (full-size photos, design files, one-off exports) and not in git.
+`photos/` and `marketing/` are local only and not in git: `photos/` holds full-size photos (profile pictures, the private journey room, website originals), `marketing/` holds flyers, social posts, link previews, print files and outreach.
