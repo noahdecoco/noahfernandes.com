@@ -4,8 +4,8 @@ import ReviewsSection from "../../components/ReviewsSection";
 import { GOOGLE_REVIEWS_URL } from "../../config";
 import { REVIEWS } from "../home/content";
 import { FAQS } from "./content";
-import GroupJourneys from "./sections/GroupJourneys";
-import Guide from "./sections/Guide";
+import BookJourney from "./sections/BookJourney";
+import ForYou from "./sections/ForYou";
 import Hero from "./sections/Hero";
 import Intro from "./sections/Intro";
 import WhatToExpect from "./sections/WhatToExpect";
@@ -18,6 +18,7 @@ export default function JourneysPage() {
     >
       <Hero />
       <Intro />
+      <ForYou />
       <WhatToExpect />
       <ReviewsSection
         kicker="From private journeys"
@@ -26,8 +27,7 @@ export default function JourneysPage() {
         className="border-t border-bone/10"
       />
       <FaqSection title="Questions" faqs={FAQS} />
-      <GroupJourneys />
-      <Guide />
+      <BookJourney />
     </PageLayout>
   );
 }

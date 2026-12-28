@@ -16,9 +16,9 @@ export default function Contact() {
               Book
             </SectionTitle>
             <p className="font-body text-bone/80 text-base sm:text-lg leading-relaxed">
-              Looking for a private journey? Tell me a little about where you
-              are right now. Hosting an event, a retreat or a workshop? Tell
-              me about it too, and I'll get back to you.
+              Are you hosting a ceremony, a retreat, a class or an event? Tell
+              me about it and I'll get back to you. If you're looking for a
+              private journey, tell me a little about where you are right now.
             </p>
             <p className="font-body text-bone/65 text-sm mt-6">
               Or email me directly at{" "}

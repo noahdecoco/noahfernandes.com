@@ -5,9 +5,10 @@ import { useState, type FormEvent } from "react";
 const FORMSPREE_ID = "mvkzdzqn";
 
 const EVENT_TYPES = [
+  "Ceremony, retreat or breathwork",
+  "Sound journey for a group or studio",
+  "Live-looping set (dance, festival, venue)",
   "Private journey",
-  "Group sound journey (incl. retreat or ceremony)",
-  "Live-looping journey (dance, festival, venue)",
   "Something else",
 ];
 
@@ -142,7 +143,7 @@ export default function ContactForm({ email }: { email: string }) {
           name="Message"
           required
           rows={5}
-          placeholder="Where you are right now, or the event you have in mind…"
+          placeholder="The event you have in mind, or where you are right now…"
           className={fieldClass}
         />
       </div>

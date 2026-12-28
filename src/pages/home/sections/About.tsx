@@ -25,7 +25,7 @@ export default function About() {
         <div className="font-body text-bone/75 text-base sm:text-lg leading-relaxed space-y-6">
           <SectionTitle align="left">About</SectionTitle>
           <p>
-            Noah Fernandes was born and raised in Goa, India, and has been
+            Noah Fernandes is a musician, born and raised in Goa, India, and
             based in Amsterdam since 2015. He creates immersive music with the
             instruments he has collected from the places he has travelled to
             over the years, and the ones he was born with: his voice, his
@@ -42,9 +42,8 @@ export default function About() {
             journey inward, or something in between.
           </p>
           <p>
-            Noah plays sound journeys, on their own or within breathwork,
-            ceremonies and retreats, and live-looping journeys that move bigger
-            crowds. In 2024 he
+            Noah plays for ceremonies, retreats and breathwork, hosts sound
+            journeys, and plays live-looping sets that move bigger crowds. In 2024 he
             founded{" "}
             <a href={JOURNEYS_PATH} className={inlineLink}>
               Safe and Sound Journeys

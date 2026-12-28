@@ -10,20 +10,37 @@ import type { Review } from "../../components/ReviewsSection";
 export type Video = { id: string; title: string; frame?: string };
 
 export const VIDEOS: Video[] = [
-  { id: "oRT6zA0aBbU", title: "Calm your anxious mind" },
   { id: "QKBYHoLNZ9U", title: "A Sound Journey from Ashram to Jungle" },
+  { id: "oRT6zA0aBbU", title: "Calm your anxious mind" },
   { id: "Lhbb1zT3tX4", title: "Guitar melody for the spring sun" },
   { id: "2OI-pz6DttQ", title: "Healing Bansuri Melodies" },
 ];
 
 export type Offering = {
-  size: string; // who it's for, shown small above the title
   title: string;
   body: string;
-  link?: { label: string; href: string };
+  note?: string; // where Noah plays this now, shown small below the text
 };
 
-// the main offer, shown large at the top of Offerings (one-on-one)
+// what people book Noah's music for, in a row
+export const OFFERINGS: Offering[] = [
+  {
+    title: "Ceremonies & Retreats",
+    body: "Live music for ceremonies, retreats and breathwork sessions. Noah plays in the moment, and supports the people, the space and the facilitators he works with.",
+    note: "Part of the Alegria Retreats team",
+  },
+  {
+    title: "Sound Journeys",
+    body: "You lie down and listen while Noah plays voice, flute, guitar, drums and other instruments live. For yoga studios, small groups and private gatherings.",
+    note: "Tuesdays at 7pm at Rumah Yoga, Amsterdam",
+  },
+  {
+    title: "Live-Looping Sets",
+    body: "Music built up live with a looper, layer by layer, for ecstatic dances, festivals and events.",
+  },
+];
+
+// the one-on-one work, shown further down the home page and on the journeys page
 export const PRIVATE_JOURNEY = {
   title: "Private Sound Journeys",
   body: "A one-on-one moment to slow down and find what's true for you. The answer is often already inside you, but it's buried under the noise of the mind. With live sound and music, combined with parts-work (Internal Family Systems), Noah helps you quiet that noise, so you can see your next steps.",
@@ -45,20 +62,6 @@ export const PRIVATE_JOURNEY = {
     "new energy",
   ],
 };
-
-// the same journeys at a bigger size, in a row below
-export const OFFERINGS: Offering[] = [
-  {
-    size: "A small group",
-    title: "Group Sound Journeys",
-    body: "Intimate journeys for around 10 people, on their own or as part of breathwork, ceremonies and retreats.",
-  },
-  {
-    size: "A big crowd",
-    title: "Live-Looping Journeys",
-    body: "The same journey music, built live with a looper, for ecstatic dances, festivals, events and venues.",
-  },
-];
 
 // short quotes from Google reviews of private sessions
 export const REVIEWS: Review[] = [
@@ -100,10 +103,6 @@ export const REVIEWS: Review[] = [
 
 export const FAQS: Faq[] = [
   {
-    q: "How do I book a private journey?",
-    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time.',
-  },
-  {
     q: "What kind of music does Noah play?",
     a: "Mostly live looping, layering sounds in the moment. Every set is shaped by the people who are there, so no two are the same.",
   },
@@ -121,6 +120,10 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How can I hear Noah's music first?",
-    a: "Watch his live-looping sets on YouTube below, or listen to his studio productions on Spotify.",
+    a: "Watch his live videos on YouTube above, or listen to his studio productions on Spotify.",
+  },
+  {
+    q: "How do I book a private journey?",
+    a: 'Choose "Private journey" in the form below and share a little about where you are right now. Noah will get back to you to find a time.',
   },
 ];
