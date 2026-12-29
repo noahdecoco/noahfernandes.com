@@ -11,7 +11,7 @@ export default function PageLayout({
   cta,
   children,
 }: {
-  page: "home" | "journeys";
+  page: "home" | "journeys" | "live-music";
   cta: HeaderCta;
   children: ReactNode;
 }) {

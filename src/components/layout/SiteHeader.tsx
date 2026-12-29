@@ -12,7 +12,7 @@ export default function SiteHeader({
   page,
   cta,
 }: {
-  page: "home" | "journeys";
+  page: "home" | "journeys" | "live-music";
   cta: HeaderCta;
 }) {
   const [open, setOpen] = useState(false);

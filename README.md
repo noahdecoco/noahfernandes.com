@@ -1,9 +1,10 @@
 # noahfernandes.com
 
-Website of Noah Fernandes. Vite, React and Tailwind, two pages:
+Website of Noah Fernandes. Vite, React and Tailwind, three pages:
 
 - `/` (`index.html`, `src/pages/home/`): the main page
-- `/journeys/` (`journeys/index.html`, `src/pages/journeys/`): Safe and Sound Journeys
+- `/journeys/` (`journeys/index.html`, `src/pages/journeys/`): private sound journeys
+- `/live-music/` (`live-music/index.html`, `src/pages/live-music/`): live music for retreats and ceremonies
 
 ## Where to change things
 
@@ -11,7 +12,8 @@ Website of Noah Fernandes. Vite, React and Tailwind, two pages:
 - **A section's wording or layout:** `src/pages/<page>/sections/`
 - **Email, socials, menu, footer links, KvK/btw:** `src/config.ts`
 - **Colours and fonts:** `src/index.css`; shared button and link styles in `src/styles.ts`
-- **Page titles and link previews:** `index.html` and `journeys/index.html`
+- **Page titles and link previews:** `index.html`, `journeys/index.html` and `live-music/index.html`
+- **List of pages for search engines:** `public/sitemap.xml`
 - **Events:** the Google Sheet (see the comment in `src/lib/events.ts`). No rebuild needed.
   Type `Journey`, `Ceremony` or `Breathwork` also shows the event on the Journeys page.
 - **Newsletter:** Kit form, `src/components/forms/NewsletterForm.tsx`

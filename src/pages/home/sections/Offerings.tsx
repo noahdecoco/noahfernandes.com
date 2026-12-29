@@ -26,6 +26,14 @@ export default function Offerings() {
                 {o.note}
               </p>
             )}
+            {o.link && (
+              <a
+                href={o.link.href}
+                className="inline-block mt-4 font-body text-bone text-sm underline underline-offset-4 decoration-ochre/60 hover:text-ochre transition-colors"
+              >
+                {o.link.label}
+              </a>
+            )}
           </div>
         ))}
       </div>

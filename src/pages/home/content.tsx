@@ -1,5 +1,6 @@
 import type { Faq } from "../../components/FaqSection";
 import type { Review } from "../../components/ReviewsSection";
+import { LIVE_MUSIC_PATH } from "../../config";
 
 // edit this file to change the home page's videos, offerings, reviews and FAQ
 // (contact details, socials and menus live in src/config.ts)
@@ -19,6 +20,7 @@ export const VIDEOS: Video[] = [
 export type Offering = {
   title: string;
   body: string;
+  link?: { label: string; href: string };
   note?: string; // where Noah plays this now, shown small below the text
 };
 
@@ -28,6 +30,7 @@ export const OFFERINGS: Offering[] = [
     title: "Ceremonies & Retreats",
     body: "Live music for ceremonies, retreats and breathwork sessions. Noah plays in the moment, and supports the people, the space and the facilitators he works with.",
     note: "Part of the Alegria Retreats team",
+    link: { label: "More about music for retreats", href: LIVE_MUSIC_PATH },
   },
   {
     title: "Sound Journeys",

@@ -11,6 +11,7 @@ export const HIPSY_URL = "https://hipsy.nl/safeandsoundjourneys";
 export const GOOGLE_REVIEWS_URL =
   "https://www.google.com/maps/place/?q=place_id:ChIJbczyFTOdVaYR11YfIeetH-M";
 export const JOURNEYS_PATH = "/journeys/";
+export const LIVE_MUSIC_PATH = "/live-music/";
 export const INSTAGRAM_URL = "https://www.instagram.com/sounds.like.noah/";
 export const INSIGHT_TIMER_URL = "https://insighttimer.com/noahfernandes";
 
@@ -56,6 +57,7 @@ export const FOOTER_LINKS = [
   { label: "Offerings", href: "/#offerings" },
   { label: "Events", href: "/#events" },
   { label: "About", href: "/#about" },
+  { label: "Retreats & Ceremonies", href: LIVE_MUSIC_PATH },
   { label: "Private Journeys", href: JOURNEYS_PATH },
   { label: "FAQ", href: "/#faq" },
   { label: "Book", href: "/#contact" },
