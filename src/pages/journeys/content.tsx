@@ -4,13 +4,27 @@ import { inlineLink } from "../../styles";
 // edit this file to change the Safe and Sound Journeys page,
 // which is about private journeys.
 
-// the practical details, shown in a row under "What to Expect".
-// leave price empty ("") to hide it.
+// the practical details, shown in a row under "What to Expect"
 export const PRACTICAL = {
   length: "1.5 to 2 hours, including the conversation before and after",
   where: "Amsterdam Noord. Home visits on request, for an additional fee",
-  price: "€150 per session, introductory offer until 31 March 2027 (then €200)",
 };
+
+// the two ways to book, with their prices
+export const OPTIONS = [
+  {
+    title: "One session",
+    price: "€150",
+    priceNote: "Introductory price until 31 March 2027, then €200",
+    body: "A complete journey on its own. You arrive, go inwards with the music, and have time afterwards to talk about what you found.",
+  },
+  {
+    title: "Three sessions",
+    price: "€450",
+    priceNote: "Introductory price until 31 March 2027, then €540",
+    body: "For when you want to spend more time with what comes up. In the first session you slow down and see what's there, in the second you go deeper, and in the third you look at how to bring it into your life. We plan them two to three weeks apart.",
+  },
+];
 
 export const STEPS = [
   {
@@ -43,6 +57,10 @@ export const FAQS: Faq[] = [
   {
     q: "Do I need any experience?",
     a: "No. Most people come without having done anything like this before. Everything is explained at the start, and you can go at your own pace.",
+  },
+  {
+    q: "Should I book one session or three?",
+    a: "If this is new to you, start with one and see how it feels. If you'd like to continue afterwards, your first session counts towards the package of three.",
   },
   {
     q: "Is this therapy?",

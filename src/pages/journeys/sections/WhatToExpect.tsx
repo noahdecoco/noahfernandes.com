@@ -4,12 +4,11 @@ import Section from "../../../components/layout/Section";
 import SectionTitle from "../../../components/layout/SectionTitle";
 import { PRACTICAL, STEPS } from "../content";
 
-// the practical details, in the order shown. price is hidden while empty.
+// the practical details, in the order shown
 const DETAILS = [
   { label: "Length", value: PRACTICAL.length },
   { label: "Where", value: PRACTICAL.where },
-  { label: "Price", value: PRACTICAL.price },
-].filter((d) => d.value);
+];
 
 export default function WhatToExpect() {
   return (

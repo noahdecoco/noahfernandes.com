@@ -8,6 +8,7 @@ import BookJourney from "./sections/BookJourney";
 import ForYou from "./sections/ForYou";
 import Hero from "./sections/Hero";
 import Intro from "./sections/Intro";
+import Options from "./sections/Options";
 import WhatToExpect from "./sections/WhatToExpect";
 
 export default function JourneysPage() {
@@ -20,6 +21,7 @@ export default function JourneysPage() {
       <Intro />
       <ForYou />
       <WhatToExpect />
+      <Options />
       <ReviewsSection
         kicker="From private journeys"
         reviews={REVIEWS}
