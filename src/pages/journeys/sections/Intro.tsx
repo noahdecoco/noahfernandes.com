@@ -23,9 +23,11 @@ export default function Intro() {
             sounds different.
           </p>
           <p>
-            He is also a trained parts-work practitioner (Internal Family
-            Systems), and uses this to help you listen to what comes up while
-            the music plays.
+            Before the music, he uses parts-work (Internal Family Systems) to
+            help you notice what's going on inside, so you can open up to
+            receive the music. Afterwards you come back to it together, and
+            look at what the music brought up. Noah is a trained parts-work
+            practitioner.
           </p>
           <a href="/#about" className={`${linkClass} inline-block`}>
             More about Noah

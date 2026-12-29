@@ -33,7 +33,7 @@ export const STEPS = [
   },
   {
     title: "Set an intention",
-    body: "Together we name what you're carrying and what you'd like to explore, so the journey can be shaped around\u00a0it.",
+    body: "With parts-work, you look at what's going on inside and what you'd like to explore. This helps you open up, so you can receive the music.",
   },
   {
     title: "Journey",
@@ -41,14 +41,14 @@ export const STEPS = [
   },
   {
     title: "Come back",
-    body: "We return slowly, talk about what you found, what your next steps might be, and how to take it into everyday life.",
+    body: "We return slowly and come back to the parts-work, to look at what the music brought up, what your next steps might be, and how to take it into everyday life.",
   },
 ];
 
 export const FAQS: Faq[] = [
   {
     q: "What is the difference between a sound bath and a sound journey?",
-    a: "In a sound bath, you lie down and let the sound of instruments like singing bowls and gongs wash over you. It's mostly about rest, relaxation and letting go. A sound journey goes a step further: the music moves with you and Noah guides you inward, so there's room for exploration and insight, not only rest. In a private journey this is combined with parts-work, so you can listen to what's true for you and find clarity on your next steps.",
+    a: "In a sound bath, you lie down and let the sound of instruments like singing bowls and gongs wash over you. It's mostly about rest, relaxation and letting go. A sound journey goes a step further: the music moves with you and Noah guides you inward, so there's room for exploration and insight, not only rest. In a private journey there is also parts-work before and after the music, so you can open up to it, and then find clarity on your next steps.",
   },
   {
     q: "Why music?",
