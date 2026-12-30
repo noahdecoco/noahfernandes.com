@@ -44,4 +44,4 @@ npm run dev
 
 Pushing to `master` builds the site and copies it to the server (`.github/workflows/deploy.yml`).
 
-`photos/` and `marketing/` are local only and not in git: `photos/` holds full-size photos (profile pictures, the private journey room, website originals), `marketing/` holds flyers, social posts, link previews, print files and outreach.
+Full-size photos and marketing material (flyers, social posts, link previews, print files, outreach) are not part of this project. They are kept in `Documents/Noah Fernandes` on Noah's computer.
